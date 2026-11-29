@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+microdados_ed_basica_2024.csv
